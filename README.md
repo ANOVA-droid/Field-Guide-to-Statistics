@@ -13,7 +13,9 @@ running it yourself is worthwhile.
 ## Essays
 
 **FGS01 · [What are the odds?](essays/FGS01.pdf)**
+
 *11 August 2026*
+
 What are the chances of two people having the same birthday, or of three
 people sharing the jackpot? Journalists love to ask statisticians questions
 like these. Here are some answers.
