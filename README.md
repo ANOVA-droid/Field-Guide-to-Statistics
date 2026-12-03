@@ -5,54 +5,131 @@ Elena Moltchanova on statistical ideas that are easy to state, easy to
 misuse, and worth thinking about carefully: residuals, expectations,
 intervals, models and the assumptions hiding behind them.
 
-The essays are first published on [LinkedIn](https://www.linkedin.com/in/elena-moltchanova-5189915/). This repository
-holds each essay as a PDF for reading, together with an R script containing
-its code, so you can rerun the analyses, reproduce the figures and experiment
-for yourself.
+The essays are first published on
+[LinkedIn](https://www.linkedin.com/in/elena-moltchanova-5189915/). This
+repository collects them as PDFs, together with the R code for the essays where
+running it yourself is worthwhile.
 
 ## Essays
 
-Click a title to read the essay, or **R code** to see the script behind it.
+**FGS01 · [What are the odds?](essays/FGS01.pdf)**
+*11 August 2026*
+What are the chances of two people having the same birthday, or of three
+people sharing the jackpot? Journalists love to ask statisticians questions
+like these. Here are some answers.
 
-| No. | Title | Code | Published |
-|:---:|-------|:----:|-----------|
-| 01 | [What are the odds?](essays/FGS01-what-are-the-odds.pdf) | [R code](essays/FGS01-what-are-the-odds.R) | 11 Aug 2026 |
-| 02 | [ANOVA and research question](essays/FGS02-anova-and-research-question.pdf) | [R code](essays/FGS02-anova-and-research-question.R) | 18 Aug 2026 |
-| 03 | [Why I rarely recommend power analysis](essays/FGS03-why-i-rarely-recommend-power-analysis.pdf) | [R code](essays/FGS03-why-i-rarely-recommend-power-analysis.R) | 25 Aug 2026 |
-| 04 | [The problem of points](essays/FGS04-problem-of-points.pdf) | [R code](essays/FGS04-problem-of-points.R) | 1 Sep 2026 |
-| 05 | [Variable selection one at a time and why it is not a good idea](essays/FGS05-variable-selection-one-at-a-time.pdf) | [R code](essays/FGS05-variable-selection-one-at-a-time.R) | 8 Sep 2026 |
-| 06 | [Simple regression and Simpson's paradox](essays/FGS06-simple-regression-and-simpsons-paradox.pdf) | [R code](essays/FGS06-simple-regression-and-simpsons-paradox.R) | 15 Sep 2026 |
-| 07 | [Same finding – different interpretation](essays/FGS07-same-finding-different-interpretation.pdf) | [R code](essays/FGS07-same-finding-different-interpretation.R) | 22 Sep 2026 |
-| 08 | [How to BAA](essays/FGS08-how-to-baa.pdf) | [R code](essays/FGS08-how-to-baa.R) | 29 Sep 2026 |
-| 09 | [Help! My data are not normal](essays/FGS09-my-data-are-not-normal.pdf) | [R code](essays/FGS09-my-data-are-not-normal.R) | 6 Oct 2026 |
-| 10 | [Power analysis and pizza party](essays/FGS10-power-analysis-and-pizza-party.pdf) | [R code](essays/FGS10-power-analysis-and-pizza-party.R) | 13 Oct 2026 |
-| 11 | [Should I do ANOVA or regression?](essays/FGS11-anova-or-regression.pdf) | [R code](essays/FGS11-anova-or-regression.R) | 20 Oct 2026 |
-| 12 | [Starplots and Chernoff faces](essays/FGS12-starplots-and-chernoff-faces.pdf) | [R code](essays/FGS12-starplots-and-chernoff-faces.R) | 27 Oct 2026 |
-| 13 | *There is no FGS13, for the same reason some buildings have no 13th floor.* | | |
-| 14 | [Seasonal phenomena](essays/FGS14-seasonal-phenomena.pdf) | [R code](essays/FGS14-seasonal-phenomena.R) | 3 Nov 2026 |
-| 15 | [How to reach 95% accuracy](essays/FGS15-how-to-reach-95-percent-accuracy.pdf) | [R code](essays/FGS15-how-to-reach-95-percent-accuracy.R) | 10 Nov 2026 |
-| 16 | [How not to encode missing data](essays/FGS16-how-not-to-encode-missing-data.pdf) | [R code](essays/FGS16-how-not-to-encode-missing-data.R) | 17 Nov 2026 |
-| 17 | [Complete separation in logistic regression](essays/FGS17-complete-separation-in-logistic-regression.pdf) | [R code](essays/FGS17-complete-separation-in-logistic-regression.R) | 24 Nov 2026 |
-| 18 | [Fifty cars and three models](essays/FGS18-fifty-cars-and-three-models.pdf) | [R code](essays/FGS18-fifty-cars-and-three-models.R) | 1 Dec 2026 |
+**FGS02 · [ANOVA and research questions](essays/FGS02.pdf)**
+*18 August 2026*
+An essay about interesting research questions, which often get obscured by
+the instinct to do ANOVA.
 
-## What's in the essays folder
+**FGS03 · [Why I rarely recommend power analysis](essays/FGS03.pdf)**
+*25 August 2026*
+Reflections on my experience of doing power analysis (also known as sample
+size calculation), and why I rarely recommend it, especially for postgraduate
+projects.
 
-All files live in a single folder, [`essays/`](essays/). For each essay there is
+**FGS04 · [The Problem of Points](essays/FGS04.pdf)**
+*1 September 2026*
+The problem of points is a charming statistical puzzle which has interested
+some very great mathematicians over the years. Despite its apparent
+simplicity, there are different ways to approach it, and different answers.
+It also raises questions about fairness, equity and equality which go beyond
+probability theory, which makes it a nice little problem to give to a class.
 
-- a **PDF** of the essay, for reading in the browser or printing;
-- an **R script (.R)** with all the code used in the essay, including the
-  code for the figures;
-- any **data files** the script needs.
+**FGS05 · [Regression variable selection one at a time and why it is not a good idea](essays/FGS05.pdf)**
+*8 September 2026* · [R code](essays/FGS05.R)
+An illustration of why using pairwise simple regressions to select variables
+for the eventual model is not a good idea.
 
-Files belonging to the same essay share its number, for example
-`FGS18-fifty-cars-and-three-models.pdf` and `FGS18-fifty-cars-and-three-models.R`.
+**FGS06 · [Simple Regression and Simpson's Paradox](essays/FGS06.pdf)**
+*15 September 2026* · [R code](essays/FGS06.R)
+Another simple illustration of why using pairwise simple regressions to select
+variables for the eventual model is not a good idea.
 
-## Running the code
+**FGS07 · [Beyond Statistical Significance vs. Practical Significance](essays/FGS07.pdf)**
+*22 September 2026*
+The difference between statistical significance and practical significance is
+an oft-repeated story. Those who work in epidemiology and adjacent areas will
+hopefully also be familiar with the difference between changes in relative
+risk and changes in absolute risk. But what about the implications for an
+individual versus the implications for a population?
 
-The essays use [R](https://r-project.org/), most conveniently through
-[RStudio](https://posit.co/download/rstudio-desktop/). To reproduce an essay's
-analyses and figures, open its .R file in RStudio and run it. Packages used are
-loaded at the top of each script and are available from CRAN.
+**FGS08 · [How to make (almost) everyone (look) better than average](essays/FGS08.pdf)**
+*29 September 2026*
+You know that fabulous managerial aspiration for everyone to be above
+average? Well… I've worked out how to achieve it.
+
+**FGS09 · [Help: My Data are not Normal!](essays/FGS09.pdf)**
+*6 October 2026* · [R code](essays/FGS09.R)
+Many requests for help I receive in my statistical consulting job contain the
+words "my data are not normal". My reflections on why this is (usually) not
+really a problem.
+
+**FGS10 · [Power Analysis and a Pizza Party](essays/FGS10.pdf)**
+*13 October 2026*
+According to textbooks, in power analysis one is given the necessary
+information to produce the required sample size. In real life, one is often
+asked to justify a sample size already chosen by the research team. Today's
+thoughts are about making do with two pizzas for a rather large gathering.
+
+**FGS11 · [Should I do ANOVA or regression?](essays/FGS11.pdf)**
+*20 October 2026* · [R code](essays/FGS11.R)
+My answer to the frequently asked question "Should I do ANOVA or regression?"
+
+**FGS12 · [Star Plots and Chernoff Faces](essays/FGS12.pdf)**
+*27 October 2026* · [R code](essays/FGS12.R)
+Rather whimsical visualisation tools which may nevertheless come in quite
+handy.
+
+**FGS13**
+*There is no FGS13, for the same reason some buildings have no 13th floor.*
+
+**FGS14 · [Seasonal Phenomena and Trigonometric Functions](essays/FGS14.pdf)**
+*3 November 2026* · [R code](essays/FGS14.R)
+Seasonality is a common feature of many environmental, ecological and
+physiological datasets. We often encounter annual cycles, but seasonal
+patterns can also be monthly, weekly or diurnal. My favourite way of modelling
+them is with trigonometric functions. Here's how.
+
+**FGS15 · [How to Reach 95% Accuracy](essays/FGS15.pdf)**
+*10 November 2026*
+In my consulting practice, clients often ask for 95% accuracy. They want their
+yield prediction to be 95% correct. They want a model to predict the weight
+loss resulting from a certain amount of exercise with 95% accuracy. While this
+may sound like a very straightforward request, it can often be anything but.
+Here's why.
+
+**FGS16 · [How Not to Record Your Data](essays/FGS16.pdf)**
+*17 November 2026*
+In introductory workshops, I often get asked about file formats, but not so
+often about how to actually organise and encode data. Sometimes it is a matter
+of taste. In other cases, it is a matter of survival. Sometimes quite
+literally.
+
+**FGS17 · [Separation and what to do with it](essays/FGS17.pdf)**
+*24 November 2026* · [R code](essays/FGS17.R)
+How to recognise separation in logistic regression (and no, ignoring it is not
+a good option).
+
+**FGS18 · [Fifty Cars and Three Models. The Trouble with Residuals](essays/FGS18.pdf)**
+*1 December 2026* · [R code](essays/FGS18.R)
+In the world of neural networks and LLMs, students rarely get excited by the
+idea of regression. Yet even a linear regression with just one predictor and
+one response variable can contain a wealth of nuance. Why assumptions about
+residuals matter a lot.
+
+## Files
+
+All files are in a single folder, [`essays/`](essays/), named by essay number:
+`FGS18.pdf` is the essay itself, and `FGS18.R` its R code. R code is provided
+for essays that fit a model or create an illustrative dataset; for the others,
+the code only draws the figures. Any data files a script needs are in the same
+folder.
+
+To run a script, open it in [RStudio](https://posit.co/download/rstudio-desktop/)
+(or plain [R](https://r-project.org/)) and run it. Packages used are loaded at
+the top of each script and are available from CRAN.
 
 To get everything at once, click the green **Code** button at the top of this
 page and choose **Download ZIP**.
@@ -60,7 +137,7 @@ page and choose **Download ZIP**.
 ## Feedback
 
 Comments, questions and corrections are welcome: please
-[open an issue]([REPOSITORY URL]/issues) or get in touch on LinkedIn.
+[open an issue](https://github.com/ANOVA-droid/Field-Guide-to-Statistics/issues) or get in touch on LinkedIn.
 
 ## Licence
 
